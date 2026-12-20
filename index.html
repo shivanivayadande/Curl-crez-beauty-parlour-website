@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CURL CreZ Beauty Parlour | Lohegaon, Pune</title>
+<meta name="description" content="CURL CreZ Beauty Parlour in Lohegaon, Pune. Bridal makeup, party makeup, facial, waxing, manicure, pedicure and hair care. Open all 7 days.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&family=Poppins:wght@400;500;600&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#2b0a1e;--wine:#5a1238;--rose:#e0457b;--pink:#ff8fb3;--blush:#fff0f5;--gold:#e2b25a;--gold2:#f7dc9b;--ink:#2b0a1e;--soft:#7a5368}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16px/1.6 Poppins,Mukta,system-ui,sans-serif;color:var(--ink);background:var(--blush);overflow-x:clip}
+html[data-l=mr] body{font-family:Mukta,Poppins,system-ui,sans-serif;font-size:17px}
+html[data-l=en] .mr,html[data-l=mr] .en{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2,h3{font-family:"Cormorant Garamond",Mukta,serif;line-height:1.08;font-weight:700}
+html[data-l=mr] h1,html[data-l=mr] h2,html[data-l=mr] h3{font-family:Mukta,serif;font-weight:700;line-height:1.2}
+.script{font-family:"Great Vibes",cursive;font-weight:400;color:var(--gold);font-size:1.6em;line-height:1}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.ig{background:linear-gradient(45deg,#f9a13a,#e1306c 45%,#833ab4);color:#fff}
+.wa{background:#22b35e;color:#fff}
+.call{background:var(--gold);color:var(--plum)}
+.ghost{background:transparent;color:var(--gold2);border:1.5px solid var(--gold)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(43,10,30,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(226,178,90,.3)}
+nav .wrap{display:flex;align-items:center;gap:12px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;margin-right:auto;min-width:0}
+.brand img{width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}
+.brand b{font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.5px;white-space:nowrap}
+.brand b i{color:var(--pink);font-style:normal}
+.links{display:flex;gap:22px}
+.links a{color:#f3dbe6;text-decoration:none;font-size:14px}
+.links a:hover{color:var(--gold2)}
+.lang{display:flex;border:1.5px solid var(--gold);border-radius:999px;overflow:hidden;flex:none}
+.lang button{background:none;border:0;color:var(--gold2);font:600 13px Poppins,Mukta,sans-serif;padding:8px 12px;min-height:38px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--plum)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:900px){.links{display:none}}
+@media(max-width:520px){nav .btn{display:none}.brand b{font-size:19px}}
+/* hero */
+.hero{background:radial-gradient(circle at 80% 30%,#7a1a4a 0,var(--wine) 35%,var(--plum) 75%);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(247,220,155,.25) 1.5px,transparent 2px) 0 0/34px 34px;opacity:.5;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-block:56px 64px;position:relative}
+.hero .kick{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:6px 16px;font-size:13px;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,6.4vw,80px);color:#fff}
+.hero h1 span{display:block;color:var(--gold2)}
+.hero h1 .script{font-size:.75em;color:var(--pink);margin-top:6px}
+.hero p.lead{font-size:18px;color:#f6dce7;max-width:520px;margin:20px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips>span{background:rgba(255,255,255,.08);border:1px solid rgba(247,220,155,.35);border-radius:12px;padding:8px 14px;font-size:14px;color:#fbe9f0}
+.arch{position:relative;justify-self:center;width:min(100%,430px)}
+.arch .frame{border-radius:220px 220px 26px 26px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 0 0 10px rgba(226,178,90,.15),0 30px 60px rgba(0,0,0,.45);aspect-ratio:3/4}
+.arch .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arch .badge{position:absolute;left:-18px;bottom:40px;background:#fff;color:var(--plum);border-radius:18px;padding:12px 16px;box-shadow:0 14px 30px rgba(0,0,0,.3);font-size:13px;line-height:1.35}
+.arch .badge b{display:block;font-size:22px;color:var(--rose);font-family:"Cormorant Garamond",serif}
+.arch .logo-float{position:absolute;right:-14px;top:24px;width:96px;border-radius:50%;box-shadow:0 0 0 3px var(--gold),0 12px 26px rgba(0,0,0,.4)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 48px}.arch{width:min(88%,380px)}.arch .badge{left:-6px}.arch .logo-float{right:-6px;width:78px}}
+/* sections */
+section{padding-block:clamp(56px,8vw,96px)}
+.head{text-align:center;max-width:680px;margin:0 auto 40px}
+.head .script{display:block;margin-bottom:6px;color:var(--rose)}
+.head h2{font-size:clamp(34px,4.6vw,52px)}
+.head p{color:var(--soft);margin-top:10px}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.grid{gap:12px}.svc .txt{padding:12px 12px 16px}.svc h3{font-size:20px}.svc p{font-size:13px}}
+.svc{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(90,18,56,.10);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(90,18,56,.18)}
+.svc .ph{aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,var(--pink),var(--rose))}
+.svc .ph img{width:100%;height:100%;object-fit:cover}
+.svc .ph.top img{object-position:50% 18%}
+.svc .txt{padding:18px 20px 22px}
+.svc h3{font-size:26px;color:var(--wine)}
+.svc p{color:var(--soft);font-size:15px;margin-top:4px}
+.wax{display:grid;place-items:center;color:#fff;position:relative}
+.wax svg{width:46%;height:auto;opacity:.95}
+.wax::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.35),transparent 40%),radial-gradient(circle at 85% 80%,rgba(247,220,155,.45),transparent 45%)}
+/* bridal */
+.bridal{background:linear-gradient(160deg,var(--plum),var(--wine));color:#fff;position:relative;overflow:hidden}
+.bridal .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.bridal .pics{position:relative;height:560px}
+.bridal .pics img{position:absolute;border-radius:24px;border:3px solid var(--gold);object-fit:cover;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.bridal .p1{width:68%;height:88%;left:0;top:0;object-position:50% 15%}
+.bridal .p2{width:50%;height:52%;right:0;bottom:0}
+.bridal h2{font-size:clamp(36px,4.8vw,56px);color:var(--gold2)}
+.bridal .script{color:var(--pink)}
+.rates{list-style:none;padding:0;margin:26px 0 22px;display:grid;gap:2px}
+.rates li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed rgba(247,220,155,.3);font-size:17px}
+.rates li .dots{flex:1;border-bottom:1px dotted rgba(247,220,155,.4);transform:translateY(-4px)}
+.rates li b{color:var(--gold2);font-size:19px;white-space:nowrap}
+.rates li.star{color:#fff}
+.rates li.star b{color:var(--pink);font-size:22px}
+.bridal small{color:#e9c9d6}
+@media(max-width:860px){.bridal .wrap{grid-template-columns:1fr}.bridal .pics{min-height:420px;order:2}}
+/* packages */
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.pack{background:#fff;border-radius:26px;padding:30px 26px;box-shadow:0 10px 30px rgba(90,18,56,.10);display:flex;flex-direction:column;border:2px solid transparent}
+.pack.best{background:linear-gradient(170deg,var(--wine),var(--plum));color:#fff;border-color:var(--gold);transform:scale(1.03)}
+.pack .tag{align-self:flex-start;background:var(--gold);color:var(--plum);font-size:12px;font-weight:600;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.pack h3{font-size:27px;color:var(--wine)}
+.pack.best h3{color:var(--gold2)}
+.pack .price{font-family:"Cormorant Garamond",serif;font-size:52px;font-weight:700;color:var(--rose);line-height:1;margin:12px 0 16px}
+.pack.best .price{color:var(--pink)}
+.pack ul{padding-left:0;list-style:none;display:grid;gap:8px;margin-bottom:24px;flex:1;align-content:start}
+.pack li{padding-left:28px;position:relative;font-size:15px}
+.pack li::before{content:"✿";position:absolute;left:0;color:var(--rose)}
+.pack.best li::before{color:var(--gold)}
+.pack .btn{justify-content:center}
+@media(max-width:860px){.packs{grid-template-columns:1fr}.pack.best{transform:none}}
+/* hair */
+.hair .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hair img{border-radius:26px;box-shadow:0 18px 40px rgba(90,18,56,.2);border:3px solid #fff}
+.hair h2{font-size:clamp(34px,4.6vw,52px);color:var(--wine)}
+.hair p{color:var(--soft);margin:14px 0 24px}
+@media(max-width:860px){.hair .wrap{grid-template-columns:1fr}}
+/* visit */
+.visit{background:#fff}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vcard{background:var(--blush);border-radius:24px;padding:28px 24px;border:1px solid #f6d3e0}
+.vcard .ic{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--rose),var(--wine));display:grid;place-items:center;color:#fff;margin-bottom:14px}
+.vcard .ic svg{width:26px;height:26px}
+.vcard h3{font-size:25px;color:var(--wine);margin-bottom:6px}
+.vcard p{color:var(--soft)}
+.vcard .big{font-size:19px;color:var(--ink);font-weight:600}
+.vcard .btn{margin-top:16px}
+.owner{display:flex;align-items:center;gap:16px;margin-top:6px}
+.owner img{width:72px;height:72px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr}}
+/* work */
+.work{padding-block:48px}
+.work .wrap{max-width:860px}
+.work h2{font-size:28px;color:var(--wine);text-align:center}
+.work p{text-align:center;color:var(--soft);font-size:14px;margin:4px 0 18px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.thumbs img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%;object-position:50% 25%}
+@media(max-width:520px){.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* cta band */
+.band{background:linear-gradient(120deg,var(--rose),var(--wine));color:#fff;text-align:center}
+.band h2{font-size:clamp(34px,5vw,56px)}
+.band p{color:#ffe1ec;margin:10px auto 26px;max-width:560px}
+.band .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+/* footer */
+footer{background:var(--plum);color:#e8c9d6;padding:44px 0 100px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer h4{color:var(--gold2);font-family:"Cormorant Garamond",serif;font-size:22px;margin-bottom:8px}
+footer a{color:#ffd6e5}
+footer .credits{grid-column:1/-1;border-top:1px solid rgba(247,220,155,.2);padding-top:16px;font-size:12px;color:#b892a5}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(43,10,30,.95);border-top:1px solid rgba(226,178,90,.35)}
+.mbar a{flex:1;justify-content:center;padding:0 8px;font-size:14px}
+@media(max-width:700px){.mbar{display:flex}}
+@media(max-width:480px){.svc h3{font-size:21px}.svc p{font-size:13px}.svc .txt{padding:12px 12px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* cover: big name and bigger photo */
+.bigname{margin:4px 0 18px}
+.bigname b{display:block;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(60px,8.4vw,112px);line-height:.92;letter-spacing:1px;background:linear-gradient(180deg,#fff3cf,#e2b25a 55%,#b8832f);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))}
+.bigname b i{font-style:normal;background:linear-gradient(180deg,#ffd0e0,#ff8fb3 60%,#e0457b);-webkit-background-clip:text;background-clip:text}
+.bigname span.bp{display:block;font-family:"Great Vibes",cursive;font-size:clamp(34px,4.6vw,54px);color:var(--pink);margin-top:2px}
+.hero h1{font-size:clamp(28px,3.4vw,42px)}
+.hero h1 .script{font-size:1em}
+.hero .wrap{grid-template-columns:1fr 1fr;padding-block:40px 56px}
+.arch{width:min(100%,540px)}
+.arch .frame{aspect-ratio:4/5.2}
+.arch .frame img{object-position:50% 25%}
+.arch .logo-float{width:150px;right:-24px;top:20px}
+.arch .badge{bottom:56px;left:-26px;font-size:14px;padding:14px 18px}
+.arch .badge b{font-size:26px}
+.brand img{width:56px;height:56px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.arch{width:min(94%,420px)}.arch .logo-float{width:108px;right:-8px;top:14px}.arch .badge{left:-6px}}
+@media(max-width:520px){.brand img{width:50px;height:50px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/logo.png" alt="CURL CreZ logo"><b>CURL <i>CreZ</i></b></a>
+    <div class="links">
+      <a href="#services"><span class="en">Services</span><span class="mr">सेवा</span></a>
+      <a href="#bridal"><span class="en">Bridal</span><span class="mr">ब्रायडल</span></a>
+      <a href="#packages"><span class="en">Packages</span><span class="mr">पॅकेजेस</span></a>
+      <a href="#visit"><span class="en">Visit us</span><span class="mr">पत्ता</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button>
+      <button type="button" id="l-mr" data-l="mr" aria-pressed="false">मराठी</button>
+    </div>
+    <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><span class="en">Book now</span><span class="mr">बुक करा</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="kick"><span class="en">Beauty parlour for women · Lohegaon, Pune</span><span class="mr">महिलांसाठी ब्युटी पार्लर · लोहगाव, पुणे</span></span>
+      <div class="bigname"><b>CURL <i>CreZ</i></b><span class="bp">Beauty Parlour</span></div>
+      <h1>
+        <span class="en">Look beautiful.</span><span class="mr">सुंदर दिसा,</span>
+        <span class="en">Feel confident.</span><span class="mr">आत्मविश्वासाने जगा.</span>
+        <em class="script en">your glow starts here</em><em class="script mr" style="font-family:Mukta;font-size:.5em;font-style:normal">तुमचा glow इथून सुरू होतो</em>
+      </h1>
+      <p class="lead">
+        <span class="en">Bridal makeup, party looks, facials, waxing, manicure, pedicure and hair care. Everything you need, done with love at CURL CreZ.</span>
+        <span class="mr">ब्रायडल मेकअप, पार्टी लुक, फेशियल, वॅक्सिंग, मॅनिक्युअर, पेडिक्युअर आणि केसांची काळजी. सगळं काही एकाच ठिकाणी, CURL CreZ मध्ये, प्रेमाने.</span>
+      </p>
+      <div class="cta">
+        <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="en">Book on Instagram</span><span class="mr">Instagram वर बुक करा</span></a>
+        <a class="btn wa" href="https://wa.me/919699361622?text=Hi%20CURL%20CreZ%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>WhatsApp</a>
+        <a class="btn call" href="tel:+919699361622"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span class="en">Call</span><span class="mr">कॉल करा</span></a>
+      </div>
+      <div class="chips">
+        <span><span class="en">Open all 7 days</span><span class="mr">आठवड्याचे सातही दिवस</span></span>
+        <span>10:30 – 2:00 · 4:00 – 9:00</span>
+        <span><span class="en">Near Tukaram Mandir</span><span class="mr">तुकाराम मंदिराजवळ</span></span>
+      </div>
+    </div>
+    <div class="arch">
+      <div class="frame"><img src="images/cover-bride.jpg" alt="Smiling bride in a maroon saree with gajra"></div>
+      <img class="logo-float" src="images/logo.png" alt="">
+      <div class="badge"><b>₹5,000</b><span class="en">Shaadi bridal makeup</span><span class="mr">लग्नाचा ब्रायडल मेकअप</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <span class="script"><span class="en">pamper yourself</span><span class="mr" style="font-family:Mukta;font-size:.6em">स्वतःचे लाड करा</span></span>
+      <h2><span class="en">Our services</span><span class="mr">आमच्या सेवा</span></h2>
+      <p><span class="en">From a quick tidy-up to your big day, we take care of you from head to toe.</span><span class="mr">छोट्या clean-up पासून लग्नाच्या दिवसापर्यंत, डोक्यापासून पायापर्यंत तुमची काळजी आम्ही घेतो.</span></p>
+    </div>
+    <div class="grid">
+      <article class="svc"><div class="ph top"><img src="images/bridal.jpg" alt="Bridal makeup" loading="lazy"></div><div class="txt"><h3><span class="en">Bridal makeup</span><span class="mr">ब्रायडल मेकअप</span></h3><p><span class="en">Haldi, mehendi, sangeet, shaadi and reception looks.</span><span class="mr">हळद, मेहंदी, संगीत, लग्न आणि रिसेप्शनसाठी खास लुक.</span></p></div></article>
+      <article class="svc"><div class="ph"><img src="images/party-makeup.jpg" alt="Party makeup" loading="lazy" style="object-position:40% 30%"></div><div class="txt"><h3><span class="en">Party makeup</span><span class="mr">पार्टी मेकअप</span></h3><p><span class="en">Glam looks for parties, engagements and functions.</span><span class="mr">पार्टी, साखरपुडा आणि कार्यक्रमांसाठी सुंदर लुक.</span></p></div></article>
+      <article class="svc"><div class="ph"><img src="images/facial.jpg" alt="Facial and clean-up" loading="lazy"></div><div class="txt"><h3><span class="en">Facial &amp; clean-up</span><span class="mr">फेशियल आणि क्लीन-अप</span></h3><p><span class="en">Facial and D-Tan clean-up for fresh, glowing skin.</span><span class="mr">फ्रेश आणि चमकदार त्वचेसाठी फेशियल आणि D-Tan क्लीन-अप.</span></p></div></article>
+      <article class="svc"><div class="ph wax"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c-2 10-3 20-1 30s1 16-1 22"/><path d="M36 6c1 9 3 17 3 27s-3 15-3 25"/><path d="M44 18l6-4M46 26l7-2M45 34h7"/><circle cx="50" cy="12" r="1.5" fill="#fff"/></svg></div><div class="txt"><h3><span class="en">Waxing &amp; threading</span><span class="mr">वॅक्सिंग आणि थ्रेडिंग</span></h3><p><span class="en">Hands, legs, underarms, eyebrows and upper lip.</span><span class="mr">हात, पाय, अंडरआर्म्स, आयब्रो आणि अप्पर लिप.</span></p></div></article>
+      <article class="svc"><div class="ph"><img src="images/manicure.jpg" alt="Manicure" loading="lazy"></div><div class="txt"><h3><span class="en">Manicure</span><span class="mr">मॅनिक्युअर</span></h3><p><span class="en">Clean, shaped and polished nails for pretty hands.</span><span class="mr">सुंदर हातांसाठी स्वच्छ, आकार दिलेली आणि पॉलिश केलेली नखं.</span></p></div></article>
+      <article class="svc"><div class="ph"><img src="images/pedicure.jpg" alt="Pedicure" loading="lazy"></div><div class="txt"><h3><span class="en">Pedicure</span><span class="mr">पेडिक्युअर</span></h3><p><span class="en">Relaxing foot care with neat, polished toes.</span><span class="mr">पायांची आरामदायी काळजी आणि सुंदर पॉलिश.</span></p></div></article>
+      <article class="svc"><div class="ph"><img src="images/hair-before-after.jpg" alt="Hair before and after" loading="lazy"></div><div class="txt"><h3><span class="en">Hair care &amp; styling</span><span class="mr">केसांची काळजी आणि स्टायलिंग</span></h3><p><span class="en">Hair spa, haircut, smooth hair and bridal hairstyles.</span><span class="mr">हेअर स्पा, हेअरकट, सरळ-मऊ केस आणि ब्रायडल हेअरस्टाइल.</span></p></div></article>
+      <article class="svc"><div class="ph"><img src="images/hairstyle.jpg" alt="Bridal hairstyle with hair jewellery" loading="lazy" style="object-position:50% 20%"></div><div class="txt"><h3><span class="en">Hairstyling for events</span><span class="mr">कार्यक्रमासाठी हेअरस्टाइल</span></h3><p><span class="en">Buns, braids and flower styles for brides and siders.</span><span class="mr">नवरी आणि करवल्यांसाठी अंबाडा, वेणी आणि गजरा स्टाइल.</span></p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="bridal" id="bridal">
+  <div class="wrap">
+    <div class="pics">
+      <img class="p1" src="images/hero-bride.jpg" alt="" loading="lazy">
+      <img class="p2" src="images/mehendi-hands.jpg" alt="" loading="lazy">
+    </div>
+    <div>
+      <span class="script"><span class="en">for your big day</span><span class="mr" style="font-family:Mukta;font-size:.6em">तुमच्या खास दिवसासाठी</span></span>
+      <h2><span class="en">Bridal &amp; event makeup rates</span><span class="mr">ब्रायडल आणि कार्यक्रम मेकअप दर</span></h2>
+      <ul class="rates">
+        <li><span><span class="en">Haldi makeup</span><span class="mr">हळद मेकअप</span></span><i class="dots"></i><b>₹3,000</b></li>
+        <li><span><span class="en">Mehendi makeup</span><span class="mr">मेहंदी मेकअप</span></span><i class="dots"></i><b>₹2,500</b></li>
+        <li><span><span class="en">Sangeet makeup</span><span class="mr">संगीत मेकअप</span></span><i class="dots"></i><b>₹3,500</b></li>
+        <li class="star"><span><span class="en">Shaadi (bridal) makeup</span><span class="mr">लग्नाचा (ब्रायडल) मेकअप</span></span><i class="dots"></i><b>₹5,000</b></li>
+        <li><span><span class="en">Reception makeup</span><span class="mr">रिसेप्शन मेकअप</span></span><i class="dots"></i><b>₹4,000</b></li>
+        <li><span><span class="en">Party makeup</span><span class="mr">पार्टी मेकअप</span></span><i class="dots"></i><b>₹2,000</b></li>
+        <li><span><span class="en">Engagement guest makeup</span><span class="mr">साखरपुडा पाहुणे मेकअप</span></span><i class="dots"></i><b>₹1,800</b></li>
+        <li><span><span class="en">Sider makeup</span><span class="mr">करवली मेकअप</span></span><i class="dots"></i><b>₹1,500</b></li>
+        <li><span><span class="en">Makeup + hairstyle combo</span><span class="mr">मेकअप + हेअरस्टाइल कॉम्बो</span></span><i class="dots"></i><b>₹1,800</b></li>
+        <li><span><span class="en">Bridal hairstyling</span><span class="mr">ब्रायडल हेअरस्टाइल</span></span><i class="dots"></i><b>₹1,000</b></li>
+        <li><span><span class="en">Sider hairstyling</span><span class="mr">करवली हेअरस्टाइल</span></span><i class="dots"></i><b>₹300–500</b></li>
+      </ul>
+      <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><span class="en">Book your bridal date</span><span class="mr">तुमची तारीख बुक करा</span></a>
+      <p style="margin-top:14px"><small><span class="en">For other services and prices, please contact us for enquiry.</span><span class="mr">इतर सेवा आणि दरांसाठी कृपया आमच्याशी संपर्क करा.</span></small></p>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="head">
+      <span class="script"><span class="en">one clear price</span><span class="mr" style="font-family:Mukta;font-size:.6em">एकच स्पष्ट किंमत</span></span>
+      <h2><span class="en">Beauty packages</span><span class="mr">ब्युटी पॅकेजेस</span></h2>
+      <p><span class="en">Pick a package and get more done in one visit.</span><span class="mr">एक पॅकेज निवडा आणि एकाच भेटीत जास्त काम करून घ्या.</span></p>
+    </div>
+    <div class="packs">
+      <article class="pack">
+        <h3><span class="en">Waxing &amp; eyebrow</span><span class="mr">वॅक्सिंग आणि आयब्रो</span></h3>
+        <div class="price">₹599</div>
+        <ul>
+          <li><span class="en">Full hand wax</span><span class="mr">पूर्ण हात वॅक्स</span></li>
+          <li><span class="en">Underarm wax</span><span class="mr">अंडरआर्म वॅक्स</span></li>
+          <li><span class="en">Half leg wax</span><span class="mr">अर्धा पाय वॅक्स</span></li>
+          <li><span class="en">Eyebrows and upper lip</span><span class="mr">आयब्रो आणि अप्पर लिप</span></li>
+        </ul>
+        <a class="btn call" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><span class="en">Choose this</span><span class="mr">हे निवडा</span></a>
+      </article>
+      <article class="pack best">
+        <span class="tag"><span class="en">Most loved</span><span class="mr">सर्वात आवडते</span></span>
+        <h3><span class="en">Ultimate beauty</span><span class="mr">अल्टिमेट ब्युटी</span></h3>
+        <div class="price">₹1,999</div>
+        <ul>
+          <li><span class="en">Hair spa</span><span class="mr">हेअर स्पा</span></li>
+          <li><span class="en">Pedicure</span><span class="mr">पेडिक्युअर</span></li>
+          <li><span class="en">Facial</span><span class="mr">फेशियल</span></li>
+          <li><span class="en">Full hand and full leg wax</span><span class="mr">पूर्ण हात आणि पूर्ण पाय वॅक्स</span></li>
+          <li><span class="en">Eyebrows</span><span class="mr">आयब्रो</span></li>
+        </ul>
+        <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><span class="en">Choose this</span><span class="mr">हे निवडा</span></a>
+      </article>
+      <article class="pack">
+        <h3><span class="en">Clean-up</span><span class="mr">क्लीन-अप</span></h3>
+        <div class="price">₹999</div>
+        <ul>
+          <li><span class="en">D-Tan clean-up</span><span class="mr">D-Tan क्लीन-अप</span></li>
+          <li><span class="en">Full hand wax</span><span class="mr">पूर्ण हात वॅक्स</span></li>
+          <li><span class="en">Underarm and half leg wax</span><span class="mr">अंडरआर्म आणि अर्धा पाय वॅक्स</span></li>
+          <li><span class="en">Eyebrows and upper lip</span><span class="mr">आयब्रो आणि अप्पर लिप</span></li>
+        </ul>
+        <a class="btn call" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><span class="en">Choose this</span><span class="mr">हे निवडा</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="hair" style="padding-top:0">
+  <div class="wrap">
+    <img src="images/hair-before-after.jpg" alt="Hair before and after at CURL CreZ" loading="lazy">
+    <div>
+      <span class="script" style="color:var(--rose)"><span class="en">real results</span><span class="mr" style="font-family:Mukta;font-size:.6em">खरा बदल</span></span>
+      <h2><span class="en">From frizzy to silky</span><span class="mr">कुरळ्या केसांपासून मऊ, सरळ केसांपर्यंत</span></h2>
+      <p><span class="en">A real hair transformation done at CURL CreZ. Ask us which hair treatment suits you and its price.</span><span class="mr">CURL CreZ मध्ये केलेला खरा बदल. तुमच्या केसांसाठी कोणती ट्रीटमेंट योग्य आहे आणि त्याची किंमत किती, हे आम्हाला विचारा.</span></p>
+      <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener"><span class="en">Ask on Instagram</span><span class="mr">Instagram वर विचारा</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="head">
+      <span class="script"><span class="en">come say hello</span><span class="mr" style="font-family:Mukta;font-size:.6em">नक्की भेट द्या</span></span>
+      <h2><span class="en">Visit CURL CreZ</span><span class="mr">CURL CreZ ला भेट द्या</span></h2>
+    </div>
+    <div class="vgrid">
+      <div class="vcard">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3><span class="en">Timings</span><span class="mr">वेळ</span></h3>
+        <p><span class="en">Open all 7 days</span><span class="mr">आठवड्याचे सातही दिवस उघडे</span></p>
+        <p class="big">10:30 AM – 2:00 PM</p>
+        <p class="big">4:00 PM – 9:00 PM</p>
+        <p style="font-size:14px"><span class="en">Closed 2 to 4 PM for a break</span><span class="mr">दुपारी 2 ते 4 ब्रेक</span></p>
+      </div>
+      <div class="vcard">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3><span class="en">Address</span><span class="mr">पत्ता</span></h3>
+        <p class="big"><span class="en">Moje Aali, near Tukaram Mandir, Lohegaon, Pune</span><span class="mr">मोजे आळी, तुकाराम मंदिराजवळ, लोहगाव, पुणे</span></p>
+        <a class="btn call" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tukaram%20Mandir%2C%20Moje%20Aali%2C%20Lohegaon%2C%20Pune" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 11 18-8-8 18-2-8-8-2Z"/></svg><span class="en">Get directions</span><span class="mr">रस्ता दाखवा</span></a>
+      </div>
+      <div class="vcard">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg></div>
+        <h3><span class="en">Meet the owner</span><span class="mr">पार्लरच्या मालकीण</span></h3>
+        <div class="owner"><img src="images/logo.png" alt=""><div><p class="big">Rani Vinod Rite</p><p><span class="en">Owner, CURL CreZ Beauty Parlour</span><span class="mr">मालकीण, CURL CreZ ब्युटी पार्लर</span></p></div></div>
+        <p style="margin-top:12px"><a href="tel:+919699361622" class="big" style="text-decoration:none">📞 96993 61622</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work">
+  <div class="wrap">
+    <h2><span class="en">Our work</span><span class="mr">आमचं काम</span></h2>
+    <p><span class="en">A few looks done at CURL CreZ, shared with permission.</span><span class="mr">CURL CreZ मध्ये केलेले काही लुक, परवानगीने.</span></p>
+    <div class="thumbs">
+      <img src="images/work-g.jpg" alt="Saree look with flower bun" loading="lazy">
+      <img src="images/work-i.jpg" alt="Bridal bun with flowers" loading="lazy">
+      <img src="images/work-j.jpg" alt="Traditional nauvari look" loading="lazy">
+      <img src="images/work-k.jpg" alt="Traditional makeup look" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2><span class="en">Ready for your glow?</span><span class="mr">तयार आहात सुंदर दिसायला?</span></h2>
+    <p><span class="en">Send us a message on Instagram or WhatsApp, or just call. We will fix a time that suits you.</span><span class="mr">Instagram किंवा WhatsApp वर मेसेज करा, किंवा फोन करा. तुमच्या सोयीची वेळ आम्ही ठरवू.</span></p>
+    <div class="cta">
+      <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn wa" href="https://wa.me/919699361622?text=Hi%20CURL%20CreZ%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn call" href="tel:+919699361622"><span class="en">Call 96993 61622</span><span class="mr">कॉल 96993 61622</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top" style="margin-bottom:10px"><img src="images/logo.png" alt=""><b>CURL <i>CreZ</i></b></a>
+      <p><span class="en">Beauty parlour for women in Lohegaon, Pune.</span><span class="mr">लोहगाव, पुणे येथील महिलांसाठी ब्युटी पार्लर.</span></p>
+    </div>
+    <div>
+      <h4><span class="en">Follow us</span><span class="mr">आम्हाला फॉलो करा</span></h4>
+      <p><a href="https://instagram.com/carl_craz_103" target="_blank" rel="noopener">Instagram: @carl_craz_103</a></p>
+      <p><a href="https://wa.me/919699361622" target="_blank" rel="noopener">WhatsApp: 96993 61622</a></p>
+    </div>
+    <div>
+      <h4><span class="en">Contact</span><span class="mr">संपर्क</span></h4>
+      <p><a href="tel:+919699361622">+91 96993 61622</a></p>
+      <p><span class="en">Moje Aali, near Tukaram Mandir, Lohegaon, Pune</span><span class="mr">मोजे आळी, तुकाराम मंदिराजवळ, लोहगाव, पुणे</span></p>
+    </div>
+    <p class="credits">
+      <span class="en">The cover photo is AI-generated, and the other model and service photos are free stock images used for decoration; the hair before/after and "Our work" photos are real CURL CreZ work.</span><span class="mr">मुख्य cover फोटो AI ने बनवलेला आहे, आणि बाकीचे मॉडेल व सेवांचे फोटो सजावटीसाठी वापरलेले free stock फोटो आहेत; केसांचा before/after आणि "आमचं काम" मधले फोटो CURL CreZ चे खरे काम आहे.</span>
+      Photo credits: bride portraits by <a href="https://www.flickr.com/photos/183612861@N04/48939180012" target="_blank" rel="noopener">shep.m.entertainment</a> (CC BY 2.0);
+      pedicure by <a href="https://www.flickr.com/photos/26496653@N07/2485114971" target="_blank" rel="noopener">ArkansasFamilyFun.com</a> (CC BY 2.0);
+      mehendi hands and manicure from <a href="https://www.rawpixel.com/image/6039732" target="_blank" rel="noopener">rawpixel</a> (CC0);
+      makeup palette by freestocks.org (CC0).
+      <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0 licence</a>. © 2026 CURL CreZ Beauty Parlour.
+    </p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn ig" href="https://ig.me/m/carl_craz_103" target="_blank" rel="noopener">Instagram</a>
+  <a class="btn wa" href="https://wa.me/919699361622" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn call" href="tel:+919699361622"><span class="en">Call</span><span class="mr">कॉल</span></a>
+</div>
+
+<script>
+{
+  const root=document.documentElement;
+  const set=l=>{root.dataset.l=l;root.lang=l==='mr'?'mr':'en';
+    document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+    try{localStorage.setItem('cc-lang',l)}catch(e){}};
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+  let saved=null;try{saved=localStorage.getItem('cc-lang')}catch(e){}
+  if(saved)set(saved);
+}
+</script>
+</body>
+</html>
